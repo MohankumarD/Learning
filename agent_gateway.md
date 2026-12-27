@@ -2,6 +2,9 @@
 
 Agent gateway is the central governance and security enforcement layer for interactions involving agents. It serves as the network entry and exit point across managed runtimes, containers, virtual machines, and other clouds. The lesson distinguishes ingress from egress and explains how identity, registry checks, access policies, content screening, and optional authorization mechanisms apply. Its defining access behavior is default deny: calls are blocked unless explicitly permitted. Central traffic visibility also helps teams track agent activity, investigate denied calls, and support audits and incident response. The lesson concludes with common misconceptions and a brief knowledge check.
 
+<img width="973" height="491" alt="image" src="https://github.com/user-attachments/assets/cb79af35-1153-4c26-989b-2fbe542bec8f" />
+
+
 ## 1. Purpose and Position in Agent Systems
 
 As organizations run agents across multiple runtimes and clouds, those agents interact with tools, APIs, and other agents. Agent gateway provides a shared checkpoint for governing these interactions rather than relying on separate controls inside every agent.
